@@ -1,0 +1,221 @@
+{
+    "project": [
+        {
+            "title": "Dictionary app",
+            "description": "Dictionary web app with theme change. Made with React, Redux, React Icons, Scss & DictionaryAPI",
+            "gitHub": "",
+            "livePage": "",
+            "imagePath": "./images/miscPrj/dictionary.jpg"
+        },
+
+        {
+            "title": "E-commerce product page",
+            "description": "Room homepage written in ReactJs, Styled Components & Redux",
+            "gitHub": "",
+            "livePage": "",
+            "imagePath": "./images/miscPrj/e-commerce.png"
+        },
+
+        {
+            "title": "Art Gallery Website",
+            "description": "Art gallery website written in ReactJs, SCSS, React Router, React Leaflet & Leaflet API",
+            "gitHub": "",
+            "livePage": "",
+            "imagePath": "./images/miscPrj/artWeb.png"
+        },
+
+        {
+            "title": "Photosnap Multi-Page Website",
+            "description": "Photosnap multi-page website written in ReactJs, Styled Components, React Router, React Spring & React Icons",
+            "gitHub": "",
+            "livePage": "",
+            "imagePath": "./images/miscPrj/photosnap.png"
+        },
+
+        {
+            "title": "Crowdfunding Page",
+            "description": "Crowdfunding product page written in ReactJs, Styled Components, Swiper & React Scroll",
+            "gitHub": "",
+            "livePage": "",
+            "imagePath": "./images/miscPrj/crowdfunding.jpg"
+        },
+
+        {
+            "title": "Space Tourism Multi-Page",
+            "description": "Space tourism multi-page website written in ReactJs, Styled Components, Redux & React Router",
+            "gitHub": "",
+            "livePage": "",
+            "imagePath": "./images/miscPrj/space.png"
+        },
+
+        {
+            "title": "Insure Landing Page",
+            "description": "Insure landing page written in ReactJs, SCSS, React Spring, React Scroll & React Icons",
+            "gitHub": "",
+            "livePage": "",
+            "imagePath": "./images/miscPrj/insure.jpg"
+        },
+
+        {
+            "title": "Easybank Landing Page",
+            "description": "Easybank landing page written in ReactJs, SCSS & React Spring",
+            "gitHub": "",
+            "livePage": "",
+            "imagePath": "./images/miscPrj/easybank.jpg"
+        },
+
+        {
+            "title": "Manage Landing Page",
+            "description": "Manage landing page written in ReactJs, Styled Components, Swiper & React Icons",
+            "gitHub": "",
+            "livePage": "",
+            "imagePath": "./images/miscPrj/Manage.jpg"
+        },
+
+        {
+            "title": "Budget tracker app PHP",
+            "description": "A simple Budget tracker app written in PHP",
+            "gitHub": "",
+            "livePage": "#",
+            "imagePath": "./images/miscPrj/crudPHP.jpg"
+        },
+
+        {
+            "title": "Budget tracker app Django",
+            "description": "A simple Budget tracker app written in PHP",
+            "gitHub": "",
+            "livePage": "",
+            "imagePath": "./images/miscPrj/budget-django.jpg"
+        },
+
+        {
+            "title": "Fylo Landing Page",
+            "description": "Fylo simple landing page written in ReactJs & Styled Components",
+            "gitHub": "",
+            "livePage": "",
+            "imagePath": "./images/miscPrj/fylo.jpg"
+        },
+
+        {
+            "title": "Huddle Banner Page",
+            "description": "Huddle banner page with a single introductory section written in ReactJs, Styled Components & React Icons",
+            "gitHub": "",
+            "livePage": "",
+            "imagePath": "./images/miscPrj/huddleLanding.jpg"
+        },
+
+        {
+            "title": "Sunnyside Landing Page",
+            "description": "Sunnyside landing page written in ReactJs & SCSS",
+            "gitHub": "",
+            "livePage": "",
+            "imagePath": "./images/miscPrj/sunnyside.jpg"
+        },
+
+        {
+            "title": "Huddle Landing Page",
+            "description": "Huddle landing page website & color theme switcher written in ReactJs, Styled Components, Redux, React Scroll & React Icons",
+            "gitHub": "",
+            "livePage": "",
+            "imagePath": "./images/miscPrj/huddleColor.jpg"
+        },
+
+        {
+            "title": "Comments section",
+            "description": "Interactive comments section written in ReactJs, SCSS, React Icons & Redux",
+            "gitHub": "",
+            "livePage": "",
+            "imagePath": "./images/miscPrj/interactive-comments.jpg"
+        },
+        
+
+        {
+            "title": "IP Address Tracker",
+            "description": "IP Address Tracker written in ReactJs, SCSS, React Icons, Redux and Leaflet & IP Geolocation APIs",
+            "gitHub": "",
+            "livePage": "",
+            "imagePath": "./images/miscPrj/ip-location.jpg"
+        },
+
+        {
+            "title": "Password Generator",
+            "description": "Password generator written in JS & CSS",
+            "gitHub": "",
+            "livePage": "",
+            "imagePath": "./images/miscPrj/password.jpg"
+        },
+
+        {
+            "title": "Advice generator",
+            "description": "Advice generator app written in ReactJs with Styled Components and Advice Slip API",
+            "gitHub": "",
+            "livePage": "",
+            "imagePath": "./images/miscPrj/advice.jpg"
+        },
+
+        {
+            "title": "Rating component",
+            "description": "Interactive rating component written in ReactJs & Styled components",
+            "gitHub": "",
+            "livePage": "",
+            "imagePath": "./images/miscPrj/rating.jpg"
+        },
+
+        {
+            "title": "Room Homepage",
+            "description": "Room homepage written in ReactJs & SCSS",
+            "gitHub": "",
+            "livePage": "",
+            "imagePath": "./images/miscPrj/room.jpg"
+        },
+
+
+        {
+            "title": "Testimonials grid section",
+            "description": "Simple testimonials component with 5 elements set into a simple grid pattern. Made with ReactJs and CSS",
+            "gitHub": "",
+            "livePage": "",
+            "imagePath": "./images/miscPrj/testimonials.jpg"
+        },
+
+        {
+            "title": "Pricing component",
+            "description": "Pricing component with toggle written in ReactJs and Styled Components",
+            "gitHub": "",
+            "livePage": "",
+            "imagePath": "./images/miscPrj/pricing-comp.png"
+        },
+
+        {
+            "title": "Ping single column",
+            "description": "Ping single column coming soon page written in React JS & Styled components",
+            "gitHub": "",
+            "livePage": "",
+            "imagePath": "./images/miscPrj/ping-single-column.png"
+        },
+
+        {
+            "title": "Price component",
+            "description": "Single price grid component written in ReactJs & CSS",
+            "gitHub": "",
+            "livePage": "",
+            "imagePath": "./images/miscPrj/single-price-grid.png"
+        }, 
+
+        {
+            "title": "Feedback Modal",
+            "description": "Simple feedback modal written in HTML & CSS",
+            "gitHub": "",
+            "livePage": "",
+            "imagePath": "./images/miscPrj/modal.jpg"
+        },
+
+        {
+            "title": "Notes App",
+            "description": "Simple notes app written in JS & CSS",
+            "gitHub": "",
+            "livePage": "",
+            "imagePath": "./images/miscPrj/notes.jpg"
+        }
+    ]
+}
