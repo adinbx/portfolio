@@ -69,13 +69,16 @@ function Nav() {
               <Link to="/portfolio" onClick={closeMobileMenuOnLinkClick} className="nav-link">Portfolio</Link>
             </li>
             <li>
+              <Link to="/graphics" onClick={closeMobileMenuOnLinkClick} className="nav-link">Graphics</Link>
+            </li>
+            <li>
               <Link to="/contact" onClick={closeMobileMenuOnLinkClick} className="nav-link">Contact</Link>
             </li>
           </ul>
 
           <div className='mobile-menu-social-icons-container'>
             <a href="https://github.com/adinbx"><FaGithub/></a>
-            <a href="" ><FaLinkedin/></a>
+            <a href="#" ><FaLinkedin/></a>
           </div>
 
         </animated.div>

@@ -1,0 +1,28 @@
+{
+    "project": [
+        {
+            "title": "Bourdieu",
+            "description": "Description Bourdieu",
+            "imagePath": "./images/graphics/bourdieu.jpg",
+            "reversed": false
+        }, 
+        {
+            "title": "Bukowski",
+            "description": "Description Bukowski",
+            "imagePath": "./images/graphics/bukowski.jpg",
+            "reversed": true
+        },
+        {
+            "title": "Camus",
+            "description": "Description Camus",
+            "imagePath": "./images/graphics/camus.jpg",
+            "reversed": false
+        },
+        {
+            "title": "Fiat",
+            "description": "Description Fiat",
+            "imagePath": "./images/graphics/Fiat.jpg",
+            "reversed": true
+        }
+    ]
+}
